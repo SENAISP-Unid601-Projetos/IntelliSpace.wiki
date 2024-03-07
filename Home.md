@@ -2,8 +2,7 @@
  **Atores do projeto:**
 
  * Manutenção
- * Palestrante
- * Diretoria
+ * Alexa
 
 **Caso de uso:**
 
@@ -13,5 +12,7 @@
 
  Diretoria tem acesso aos relatorios dos dados gerados conforme essas ações.
 
+![Diagrama_intelliSpace](https://github.com/SSancaSH-Projetos/IntelliSpace/assets/135650259/c83c9a44-9ae1-49a4-a12b-d133d243aca2)
 
-![Diagrama_intelliSpace drawio](https://github.com/SSancaSH-Projetos/IntelliSpace/assets/135650259/cfa338ed-ffac-43a6-9bca-b9f86f381e00)
+
+
